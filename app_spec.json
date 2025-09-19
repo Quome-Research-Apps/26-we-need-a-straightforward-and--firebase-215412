@@ -1,0 +1,1 @@
+{"name": "26-we-need-a-straightforward-and--firebase-215412", "spec": {"port": 8000, "containers": [{"image": "", "name": "26-we-need-a-straightforward-and--firebase-215412", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
